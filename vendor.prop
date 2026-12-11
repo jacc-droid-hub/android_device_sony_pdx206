@@ -1,0 +1,24 @@
+# Display: smooth display (60/120 Hz)
+# Android 10 SurfaceFlinger only switches between the panel's 60/120 Hz modes
+# (and only shows the 1034 refresh rate overlay) when this is set.
+ro.surface_flinger.refresh_rate_switching=true
+ro.surface_flinger.set_idle_timer_ms=4000
+ro.surface_flinger.set_touch_timer_ms=4000
+ro.surface_flinger.set_display_power_timer_ms=1000
+ro.surface_flinger.use_smart_90_for_video=true
+
+# Sony product name, as on stock (read by nv_updater)
+vendor.somc.syscore.product.name=pdx206
+
+# Recovery adb/sideload USB IDs: Sony's, as Android uses (see bootable/recovery etc/init.rc)
+ro.vendor.recovery.usb.vid=0x0FCE
+ro.vendor.recovery.usb.adb.pid=0x320D
+
+# Sony USB product ID suffix (0x<mode>20D): edo-common's USB configs and XperiaParts USB
+# mass storage build their product IDs from it
+ro.vendor.usb.pid_suffix=20D
+
+# XperiaParts: stock screen density (Display density switch, stock-size unlock pattern) and
+# extra choices offered next to it
+ro.vendor.xperiaparts.stock_density=420
+ro.vendor.xperiaparts.extra_densities=320,360
