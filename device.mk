@@ -53,12 +53,8 @@ $(call inherit-product, vendor/sony/pdx206/pdx206-vendor.mk)
 PRODUCT_PROPERTY_OVERRIDES += \
     vendor.somc.syscore.product.name=pdx206
 
-# XperiaParts charge profile: FG aging profiles 0 (4400 mV) .. 5 (4200 mV)
+# XperiaParts screen densities, recovery and USB IDs
 PRODUCT_PROPERTY_OVERRIDES += \
-    ro.vendor.xperiaparts.aging.node=/sys/class/power_supply/bms/batt_aging_level \
-    ro.vendor.xperiaparts.aging.min=5 \
-    ro.vendor.xperiaparts.aging.max_mv=4400 \
-    ro.vendor.xperiaparts.aging.min_mv=4200 \
     ro.vendor.xperiaparts.stock_density=420 \
     ro.vendor.xperiaparts.extra_densities=320,360 \
     ro.vendor.recovery.usb.vid=0x0FCE \
