@@ -1,15 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- The Xperia 5 II's front (68 x 158 mm, 6.1" 21:9 screen), for the phone
-     pictures in Resurrection tools; generated from the phone's measurements -->
+     pictures in Resurrection tools; generated from the phone's measurements.
+     On its side, the top at the left -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="680dp"
-    android:height="1580dp"
-    android:viewportWidth="680.0"
-    android:viewportHeight="1580.0">
-  <path
-      android:fillColor="#323232"
-      android:pathData="M50.0,0.0h580.0a50.0,50.0 0,0 1,50.0,50.0v1480.0a50.0,50.0 0,0 1,-50.0,50.0h-580.0a50.0,50.0 0,0 1,-50.0,-50.0v-1480.0a50.0,50.0 0,0 1,50.0,-50.0z"/>
-  <path
-      android:fillColor="#111111"
-      android:pathData="M64.8,77.9h550.3a30.0,30.0 0,0 1,30.0,30.0v1364.1a30.0,30.0 0,0 1,-30.0,30.0h-550.3a30.0,30.0 0,0 1,-30.0,-30.0v-1364.1a30.0,30.0 0,0 1,30.0,-30.0z"/>
+    android:width="1580dp"
+    android:height="680dp"
+    android:viewportWidth="1580.0"
+    android:viewportHeight="680.0">
+  <group android:translateY="680.0" android:rotation="-90">
+    <path
+        android:fillColor="#323232"
+        android:pathData="M50.0,0.0h580.0a50.0,50.0 0,0 1,50.0,50.0v1480.0a50.0,50.0 0,0 1,-50.0,50.0h-580.0a50.0,50.0 0,0 1,-50.0,-50.0v-1480.0a50.0,50.0 0,0 1,50.0,-50.0z"/>
+    <path
+        android:fillColor="#111111"
+        android:pathData="M64.8,77.9h550.3a30.0,30.0 0,0 1,30.0,30.0v1364.1a30.0,30.0 0,0 1,-30.0,30.0h-550.3a30.0,30.0 0,0 1,-30.0,-30.0v-1364.1a30.0,30.0 0,0 1,30.0,-30.0z"/>
+    <path
+        android:strokeColor="#111111"
+        android:strokeWidth="12.0"
+        android:strokeLineCap="round"
+        android:pathData="M290.0,39.0h100.0"/>
+  </group>
 </vector>
